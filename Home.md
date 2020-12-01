@@ -1,1 +1,3 @@
-Welcome to the winadmin wiki!
+原作者已停止维护
+
+文档在这里备份
